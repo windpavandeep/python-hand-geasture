@@ -1,0 +1,18 @@
+# Hand Detection Notepad Application Dependencies
+
+# NumPy compatibility - must be <2.0 for MediaPipe compatibility
+numpy>=1.24.0,<2.0.0
+
+# Computer Vision and Image Processing
+opencv-python>=4.8.0
+mediapipe>=0.10.13
+Pillow>=10.0.0
+
+# GUI Framework (built-in with Python)
+# tkinter is included with Python standard library
+
+# Clipboard operations
+pyperclip>=1.8.0
+
+# Type checking and development
+typing-extensions>=4.8.0
